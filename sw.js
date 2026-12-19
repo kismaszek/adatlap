@@ -1,6 +1,6 @@
 // Offline: az első megnyitás után az oldal a telefonon marad, és internet nélkül is megnyílik.
 // Hálózat elsőként (így a frissítés is megérkezik), ha nincs net, a mentett példány.
-const CACHE = 'adatlap-v1';
+const CACHE = 'adatlap-v2';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', e => {
