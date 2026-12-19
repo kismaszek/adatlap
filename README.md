@@ -21,7 +21,8 @@ megjegyzések: ["szöveg, **félkövér** használható", ...]
 
 A tételek végéről az üres mezők elhagyhatók. A „Következő” az utolsó alkalomból és az időközből számolódik; ha
 a `következő` szöveg ki van töltve, az látszik helyette. Az állapot (Rendben / Hamarosan: 60 napon belül / Lejárt) csak
-a dátumból számolható.
+dátumból számolható: a kézi `következő` szövegből, ha dátumnak néz ki (`2033` → január 1., `2027. 05.` → a hónap
+1-je, `2027. 05. 14.`; az `2030–31` alakú tartomány az első évet veszi), különben az utolsó dátum + hónap-időközből.
 
 Ha a formátum változik, a nyomtatóoldal kódolóját (`adatlap.js`) is igazítani kell, és a régi címkék miatt az `1`-es
 változatot tovább kell tudni olvasni.
